@@ -1,0 +1,26 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "demo": "tsc && node dist/demo.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shizhihui-21699/ccfb-49069.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shizhihui-21699/ccfb-49069/issues"
+  },
+  "homepage": "https://github.com/shizhihui-21699/ccfb-49069#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
